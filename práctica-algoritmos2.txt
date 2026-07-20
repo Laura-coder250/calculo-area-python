@@ -1,0 +1,26 @@
+PROBLEMÁTICA:
+El usuario quiere saber cuál es el área de un círculo, teniendo el radio.
+
+
+ALGORITMO (serie de pasos que resuelve de forma eficiente un problema):
+
+1. Solicitar al usuario que ingrese el radio del círculo cuya área quiere calcular
+2. Calcular el área del círculo utilizando la fórmula area = π * radio^2
+3. Mostrar al usuario el área calculada
+
+
+PSEUDOCÓDIGO (en general los pasos están alineados con el algoritmo, pero pueden ser más)
+
+Inicio del programa
+
+    // Paso 1: Solicitar entrada el usuario
+    Mostrar mensaje: "Por favor, ingrese el radio del círculo cuya área quiere calcular: "
+    Definir la variable radio con la lectura de la entrada
+
+    // Paso 2: Calcular el área del círculo utilizando la fórmula area = π * radio^2
+    Definir la variable area y asignarle el resultado de π * radio^2
+
+    // Paso 3: Mostrar al usuario el resultado
+    Mostrar mensaje: "El área del círculo con radio", radio, "es ", area, "."
+
+Fin del programa
